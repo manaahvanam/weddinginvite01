@@ -2,30 +2,30 @@
   "config_version": "1.0",
   "invite_type": {
     "en": "Wedding Invitation",
-    "sec": "విజయ్–గాయత్రి వివాహ ఆహ్వానం"
+    "sec": "లలిత్–లహరి వివాహ ఆహ్వానం"
   },
   "metadata": {
     "title": {
-      "en": "The Wedding of Vijay & Gayathri",
-      "sec": "విజయ్ & గాయత్రి వివాహం"
+      "en": "The Wedding of Lalith & Lahari",
+      "sec": "లలిత్ & లహరి వివాహం"
     },
     "site_url": "https://manaahvanam.github.io/weddinginvite01/",
     "description": {
       "en": "A celebration of love, family, laughter, and a beautiful new beginning.",
-      "sec": "ప్రేమ, కుటుంబ బంధం, సంతోషపు నవ్వులు—విజయ్ & గాయత్రి కొత్త ప్రయాణం మొదలయ్యే పండుగకు మాతో కలిసి రండి."
+      "sec": "ప్రేమ, కుటుంబ బంధం, సంతోషపు నవ్వులు—లలిత్ & లహరి కొత్త ప్రయాణం మొదలయ్యే పండుగకు మాతో కలిసి రండి."
     },
     "keywords": {
       "en": [
         "wedding",
-        "Vijay",
-        "Gayathri",
+        "Lalith",
+        "Lahari",
         "Hyderabad",
         "celebration"
       ],
       "sec": [
         "వివాహం",
-        "విజయ్",
-        "గాయత్రి",
+        "లలిత్",
+        "లహరి",
         "హైదరాబాద్",
         "వేడుక"
       ]
@@ -34,20 +34,20 @@
   "couple": {
     "bride": {
       "name": {
-        "en": "Gayathri",
-        "sec": "గాయత్రి"
+        "en": "Lahari",
+        "sec": "లహరి"
       },
       "short_name": {
-        "en": "Gayathri",
-        "sec": "గాయత్రి"
+        "en": "Lahari",
+        "sec": "లహరి"
       },
       "pronouns": {
         "en": "she/her",
         "sec": "ఆమె/ఆమె"
       },
       "bio": {
-        "en": "The heart of every plan, an excellent cook, and the only person who can make Vijay arrive on time.",
-        "sec": "ప్రతి ప్రణాళికలో హృదయం, వంటలో దిట్ట, విజయ్‌ని టైమ్‌కు సిద్ధం చేయగల బుద్ధిమతి!"
+        "en": "The heart of every plan, an excellent cook, and the only person who can make Lalith arrive on time.",
+        "sec": "ప్రతి ప్రణాళికలో హృదయం, వంటలో దిట్ట, లలిత్‌ని టైమ్‌కు సిద్ధం చేయగల బుద్ధిమతి!"
       },
       "family": {
         "label": {
@@ -62,20 +62,20 @@
     },
     "groom": {
       "name": {
-        "en": "Vijay",
-        "sec": "విజయ్"
+        "en": "Lalith",
+        "sec": "లలిత్"
       },
       "short_name": {
-        "en": "Vijay",
-        "sec": "విజయ్"
+        "en": "Lalith",
+        "sec": "లలిత్"
       },
       "pronouns": {
         "en": "he/him",
         "sec": "అతను/అతడు"
       },
       "bio": {
-        "en": "A dependable partner, Hyderabad foodie, and a learner who now knows Gayathri is usually right.",
-        "sec": "నమ్మదగిన తోడు, హైదరాబాదీ ఆహారాల ప్రియుడు—గాయత్రి చెప్పినదే సరిగ్గా ఉంటుందని ఇప్పుడు నేర్చుకున్నాడు."
+        "en": "A dependable partner, Hyderabad foodie, and a learner who now knows Lahari is usually right.",
+        "sec": "నమ్మదగిన తోడు, హైదరాబాదీ ఆహారాల ప్రియుడు—లహరి చెప్పినదే సరిగ్గా ఉంటుందని ఇప్పుడు నేర్చుకున్నాడు."
       },
       "family": {
         "label": {
@@ -89,8 +89,8 @@
       }
     },
     "display_style": {
-      "en": "Vijay & Gayathri",
-      "sec": "విజయ్ & గాయత్రి"
+      "en": "Lalith & Lahari",
+      "sec": "లలిత్ & లహరి"
     }
   },
   "celebration": {
@@ -107,8 +107,8 @@
       "sec": "హైదరాబాదీ బిర్యానీతో, నవ్వుల వర్షంతో, మన స్నేహితులూ కుటుంబాలూ కలిసి జరుపుకుందాం."
     },
     "hashtag": {
-      "en": "#VijayWedsGayathri",
-      "sec": "#VijayWedsGayathri"
+      "en": "#LalithWedsLahari",
+      "sec": "#LalithWedsLahari"
     },
     "date": {
       "en": "Sunday, 14 February 2027",
@@ -127,8 +127,8 @@
         "sec": "మెహందీ, ఫ్రెండ్‌లు & హై టీ"
       },
       "description": {
-        "en": "Henna, snacks, family stories, and Vijay holding every tea cup.",
-        "sec": "గోరింట, టిఫిన్‌లు, కుటుంబ కథలు—విజయ్ మాత్రం టీ కప్పులన్నీ పట్టుకునే పెద్ద ఉద్యోగం ఇచ్చారు."
+        "en": "Henna, snacks, family stories, and Lalith holding every tea cup.",
+        "sec": "గోరింట, టిఫిన్‌లు, కుటుంబ కథలు—లలిత్ మాత్రం టీ కప్పులన్నీ పట్టుకునే పెద్ద ఉద్యోగం ఇచ్చారు."
       },
       "date": {
         "en": "Friday, 12 February 2027",
@@ -142,8 +142,8 @@
       },
       "location": {
         "venue_name": {
-          "en": "Gayathri House",
-          "sec": "గాయత్రి ఇల్లు"
+          "en": "Lahari House",
+          "sec": "లహరి ఇల్లు"
         },
         "address": {
           "en": "12 Lotus Colony, Jubilee Hills, Hyderabad, Telangana 500033",
@@ -188,8 +188,8 @@
       },
       "location": {
         "venue_name": {
-          "en": "Vijay House",
-          "sec": "విజయ్ ఇల్లు"
+          "en": "Lalith House",
+          "sec": "లలిత్ ఇల్లు"
         },
         "address": {
           "en": "18 Lotus Avenue, Banjara Hills, Hyderabad, Telangana 500034",
@@ -219,8 +219,8 @@
         "sec": "సంగీతం, స్టెప్పులు & ఫ్యామిలీ జోక్స్"
       },
       "description": {
-        "en": "Music, dance, family competitions, and Vijay pretending he rehearsed.",
-        "sec": "పాటలు, డాన్స్, కుటుంబాల మధ్య సరసమైన పోటీలు—విజయ్ ప్రాక్టీస్ చేశాడని చెప్పి డాన్స్‌లో కంగారు పడుతున్నాడు!"
+        "en": "Music, dance, family competitions, and Lalith pretending he rehearsed.",
+        "sec": "పాటలు, డాన్స్, కుటుంబాల మధ్య సరసమైన పోటీలు—లలిత్ ప్రాక్టీస్ చేశాడని చెప్పి డాన్స్‌లో కంగారు పడుతున్నాడు!"
       },
       "date": {
         "en": "Saturday, 13 February 2027",
@@ -266,7 +266,7 @@
       "id": "wedding",
       "name": {
         "en": "Wedding Ceremony",
-        "sec": "విజయ్ & గాయత్రి వివాహ మహోత్సవం"
+        "sec": "లలిత్ & లహరి వివాహ మహోత్సవం"
       },
       "description": {
         "en": "The sacred ceremony, warm blessings, happy tears, and one official new family group chat.",
@@ -337,8 +337,8 @@
       "local_path": "assets/images/whatsapp-preview.png",
       "public_url": "",
       "alt_text": {
-        "en": "Vijay and Gayathri wedding invitation preview",
-        "sec": "విజయ్ మరియు గాయత్రి వివాహ ఆహ్వాన ప్రివ్యూ"
+        "en": "Lalith and Lahari wedding invitation preview",
+        "sec": "లలిత్ మరియు లహరి వివాహ ఆహ్వాన ప్రివ్యూ"
       },
       "width": 2848,
       "height": 1504
@@ -347,8 +347,8 @@
       "local_path": "assets/images/hero-couple.png",
       "public_url": "",
       "alt_text": {
-        "en": "Vijay and Gayathri walking together",
-        "sec": "విజయ్ మరియు గాయత్రి కలిసి నడుస్తున్నారు"
+        "en": "Lalith and Lahari walking together",
+        "sec": "లలిత్ మరియు లహరి కలిసి నడుస్తున్నారు"
       },
       "width": 1920,
       "height": 1280
@@ -357,8 +357,8 @@
       "local_path": "assets/images/couple-portrait.png",
       "public_url": "",
       "alt_text": {
-        "en": "Portrait of Vijay and Gayathri",
-        "sec": "విజయ్ మరియు గాయత్రి చిత్రం"
+        "en": "Portrait of Lalith and Lahari",
+        "sec": "లలిత్ మరియు లహరి చిత్రం"
       },
       "width": 1200,
       "height": 1500
@@ -369,8 +369,8 @@
         "local_path": "assets/images/gallery-proposal.png",
         "public_url": "",
         "alt_text": {
-          "en": "Vijay proposing to Gayathri",
-          "sec": "గాయత్రికి విజయ్ ప్రేమను తెలిపిన చిత్రం"
+          "en": "Lalith proposing to Lahari",
+          "sec": "లహరికి లలిత్ ప్రేమను తెలిపిన చిత్రం"
         }
       },
       {
@@ -378,8 +378,8 @@
         "local_path": "assets/images/gallery-engagement.png",
         "public_url": "",
         "alt_text": {
-          "en": "Vijay and Gayathri at their engagement celebration",
-          "sec": "నిశ్చితార్థ వేడుకలో విజయ్ మరియు గాయత్రి"
+          "en": "Lalith and Lahari at their engagement celebration",
+          "sec": "నిశ్చితార్థ వేడుకలో లలిత్ మరియు లహరి"
         }
       },
       {
@@ -388,7 +388,7 @@
         "public_url": "",
         "alt_text": {
           "en": "The couple with their families",
-          "sec": "విజయ్, గాయత్రి మరియు కుటుంబ సభ్యులు"
+          "sec": "లలిత్, లహరి మరియు కుటుంబ సభ్యులు"
         }
       }
     ],
@@ -396,8 +396,8 @@
       "local_path": "assets/images/seal.png",
       "public_url": "",
       "alt_text": {
-        "en": "Vijay and Gayathri wedding seal",
-        "sec": "విజయ్ మరియు గాయత్రి వివాహ ముద్ర"
+        "en": "Lalith and Lahari wedding seal",
+        "sec": "లలిత్ మరియు లహరి వివాహ ముద్ర"
       }
     },
     "background_music": {
@@ -437,8 +437,8 @@
           "sec": "మొదటి డేట్‌లో హైదరాబాద్ ట్రాఫిక్ స్పీచ్"
         },
         "description": {
-          "en": "Hyderabad traffic made Vijay late; Gayathri made him remember the lesson forever.",
-          "sec": "హైదరాబాద్ ట్రాఫిక్ వల్ల విజయ్ లేట్—గాయత్రి మాత్రం “ఇలా జరగదు” అని జీవితాంతం గుర్తుండే పాఠం నేర్పింది."
+          "en": "Hyderabad traffic made Lalith late; Lahari made him remember the lesson forever.",
+          "sec": "హైదరాబాద్ ట్రాఫిక్ వల్ల లలిత్ లేట్—లహరి మాత్రం “ఇలా జరగదు” అని జీవితాంతం గుర్తుండే పాఠం నేర్పింది."
         }
       },
       {
@@ -446,11 +446,11 @@
         "year": 2026,
         "title": {
           "en": "The easiest yes",
-          "sec": "గాయత్రి చెప్పిన ఒక్క “అవును”"
+          "sec": "లహరి చెప్పిన ఒక్క “అవును”"
         },
         "description": {
-          "en": "Vijay asked the big question, and Gayathri said yes before checking the menu.",
-          "sec": "విజయ్ పెళ్లి అడగగానే గాయత్రి “అవును” అన్నది—ఇంకా విందు మెనూ చూడకుండా!"
+          "en": "Lalith asked the big question, and Lahari said yes before checking the menu.",
+          "sec": "లలిత్ పెళ్లి అడగగానే లహరి “అవును” అన్నది—ఇంకా విందు మెనూ చూడకుండా!"
         }
       }
     ]
@@ -460,14 +460,14 @@
       "en": "Contact",
       "sec": "సంప్రదించండి"
     },
-    "wedding_email": "hello@vijayandgayathri.example",
+    "wedding_email": "hello@lalithandlahari.example",
     "phone": "+91 98765 43210",
     "whatsapp_url": "https://wa.me/919876543210",
     "contacts": [
       {
         "role": {
           "en": "Bride's Family",
-          "sec": "గాయత్రి కుటుంబం"
+          "sec": "లహరి కుటుంబం"
         },
         "name": {
           "en": "Anita Reddy",
@@ -478,7 +478,7 @@
       {
         "role": {
           "en": "Groom's Family",
-          "sec": "విజయ్ కుటుంబం"
+          "sec": "లలిత్ కుటుంబం"
         },
         "name": {
           "en": "Rajiv Rao",
@@ -559,7 +559,7 @@
       },
       "answer": {
         "en": "Mehendi & High Tea, Haldi Morning, Sangeet Night, and the Wedding Ceremony—with music, laughter, and one happy couple guaranteed!",
-        "sec": "మెహందీ & హై టీ, పసుపు వేడుక, సంగీత సాయంత్రం, వివాహ మహోత్సవం—ఆడుటా పాడుటా నవ్వుల పండుగే, కంగ్రాట్స్ విజయ్–గాయత్రికి!"
+        "sec": "మెహందీ & హై టీ, పసుపు వేడుక, సంగీత సాయంత్రం, వివాహ మహోత్సవం—ఆడుటా పాడుటా నవ్వుల పండుగే, కంగ్రాట్స్ లలిత్–లహరికి!"
       }
     },
     {
@@ -585,8 +585,8 @@
   ],
   "footer": {
     "copyright": {
-      "en": "With love, Vijay & Gayathri",
-      "sec": "ప్రేమతో, విజయ్ & గాయత్రి"
+      "en": "With love, Lalith & Lahari",
+      "sec": "ప్రేమతో, లలిత్ & లహరి"
     },
     "privacy_label": {
       "en": "Privacy",
@@ -594,8 +594,8 @@
     },
     "privacy_url": "https://example.com/privacy",
     "social_links": {
-      "instagram": "https://instagram.com/vijayandgayathri",
-      "facebook": "https://facebook.com/vijayandgayathri"
+      "instagram": "https://instagram.com/lalithandlahari",
+      "facebook": "https://facebook.com/lalithandlahari"
     }
   },
   "language": {
@@ -628,8 +628,8 @@
   "locations": {
     "bride_house": {
       "name": {
-        "en": "Gayathri House",
-        "sec": "గాయత్రి ఇల్లు"
+        "en": "Lahari House",
+        "sec": "లహరి ఇల్లు"
       },
       "address": {
         "en": "12 Lotus Colony, Jubilee Hills, Hyderabad, Telangana 500033",
@@ -639,8 +639,8 @@
     },
     "groom_house": {
       "name": {
-        "en": "Vijay House",
-        "sec": "విజయ్ ఇల్లు"
+        "en": "Lalith House",
+        "sec": "లలిత్ ఇల్లు"
       },
       "address": {
         "en": "18 Lotus Avenue, Banjara Hills, Hyderabad, Telangana 500034",
